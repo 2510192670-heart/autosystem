@@ -1,0 +1,25 @@
+{
+  "project_name": "project-name",
+  "created": "",
+  "updated": "",
+  "metadata": {
+    "tech_stack": [],
+    "estimated_sessions": 0
+  },
+  "features": [
+    {
+      "id": "example-feature",
+      "category": "core",
+      "description": "Description of what this feature implements",
+      "steps": [
+        "Step 1: First implementation action",
+        "Step 2: Second implementation action",
+        "Step 3: Testing and validation"
+      ],
+      "status": "pending",
+      "passes": 0,
+      "dependencies": [],
+      "estimated_lines": 50
+    }
+  ]
+}

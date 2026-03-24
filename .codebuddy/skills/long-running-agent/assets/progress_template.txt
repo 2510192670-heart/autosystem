@@ -1,0 +1,34 @@
+# Project Progress Log
+
+## Project: [project-name]
+## Started: [date]
+
+---
+
+## Session: [date-time]
+
+### Context
+- Working directory: [path]
+- Agent: Initializer | Coding
+
+### Completed
+- [x] Feature: [feature-id]
+  - [Implementation details]
+
+### In Progress
+- [ ] Feature: [feature-id] (%)
+  - [Current state]
+  - [Next steps]
+
+### Blocked
+- [ ] Feature: [feature-id]
+  - Blocker: [reason]
+
+### Next Session
+- Continue: [feature-id]
+- Then: [next-feature-id]
+
+### Notes
+- [Any important observations or decisions]
+
+---
